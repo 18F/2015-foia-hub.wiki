@@ -24,3 +24,6 @@ Here's a close up of the banner at the top:
 # Listing All Federal Agencies
 
 [<img src="https://cloud.githubusercontent.com/assets/636752/7146762/d8772594-e2c3-11e4-9639-c75bb9f3c3d2.png">](https://cloud.githubusercontent.com/assets/636752/7146762/d8772594-e2c3-11e4-9639-c75bb9f3c3d2.png)
+
+# About This Project
+[<img src="https://cloud.githubusercontent.com/assets/636752/7146755/d3945b64-e2c3-11e4-925c-e8f300093e18.png">](https://cloud.githubusercontent.com/assets/636752/7146755/d3945b64-e2c3-11e4-925c-e8f300093e18.png)
