@@ -11,6 +11,8 @@ To help this, a user can search by: agency name (including partials), abbreviati
 
 Some offices within cabinet-level departments are agencies in their own right. For example, the 'Census Bureau' and 'FBI' are also searchable as first-level entities, even though they are part of the Departments of Commerce and Justice respectively. Our user research indicates that people are more likely to search for 'Census' than they are 'Department of Commerce' if they are in fact looking for the Census Bureau. 
 
+Providing better search and routing will hopefully decrease the number of mis-routed requests. 
+
 [<img src="https://cloud.githubusercontent.com/assets/636752/7146858/8553a1b6-e2c4-11e4-9be2-1d78b3af1f3d.png">](https://cloud.githubusercontent.com/assets/636752/7146858/8553a1b6-e2c4-11e4-9be2-1d78b3af1f3d.png)
 
 
