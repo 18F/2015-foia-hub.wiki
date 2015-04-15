@@ -1,7 +1,8 @@
 # Introduction 
 
 
-# Screenshots
+
+# openFOIA
 
 ## Home Page
 
@@ -34,4 +35,7 @@ Here's a close up of the banner at the top:
 [<img src="https://cloud.githubusercontent.com/assets/636752/7146755/d3945b64-e2c3-11e4-925c-e8f300093e18.png">](https://cloud.githubusercontent.com/assets/636752/7146755/d3945b64-e2c3-11e4-925c-e8f300093e18.png)
 
 # Developer Page
+
+The developer page is intended for those with a need for access to our bulk data, or information about our Application Programming Interface (API). By offering a bulk data and API option, we're sharing our work towards ensuring accurate and validated data with others (inside and outside government). Other FOIA vendors can benefit from our contact data. This increases the reach of our efforts. 
+
 [<img src="https://cloud.githubusercontent.com/assets/636752/7146747/c8cc69ba-e2c3-11e4-945c-39ea93d75ad7.png">](https://cloud.githubusercontent.com/assets/636752/7146747/c8cc69ba-e2c3-11e4-945c-39ea93d75ad7.png)
