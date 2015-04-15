@@ -23,6 +23,8 @@ Here's a close up of the banner at the top:
 
 ## Search 
 
+openFOIA offers an auto-complete search (across agency names and abbreviations) providing quicker routing for users who know which agency or office they are looking for. 
+
 [<img src="https://cloud.githubusercontent.com/assets/636752/7146786/f8ee05d6-e2c3-11e4-816c-635d0894641d.png">](https://cloud.githubusercontent.com/assets/636752/7146786/f8ee05d6-e2c3-11e4-816c-635d0894641d.png)
 
 
