@@ -1,6 +1,6 @@
 # Introduction 
 
-
+After an extensive discovery process with students, transparency groups, journalists and other civically engaged organizations the first iteration of openFOIA is intended for first time and novice FOIA requesters. 
 
 # openFOIA
 
