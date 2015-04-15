@@ -46,7 +46,7 @@ Users unfamiliar with the FOIA process will find the most useful information on 
 - Links to important agency FOIA information, including its FOIA library or where its regulations are; and
 - FOIA request contact information, which provides multiple avenues by which a user can make a request. 
 
-openFOIA has information for 99 agencies and approximately 331 offices, each of which has their own agency landing page. This effectively reduces the barrier of entry on making a FOIA request by making it easier to discover the appropriate agency or office and better arms the user with information that is important to making a successful request. 
+openFOIA has information for 99 agencies and approximately 331 offices, each of which has their own agency landing page. This data was validated and corrected through an extensive and exhaustive process. We are working with the DOJ to work on a solution that cleanly collects updated information. This effectively reduces the barrier of entry on making a FOIA request by making it easier to discover the appropriate agency or office and better arms the user with information that is important to making a successful request. 
 
 [<img src="https://cloud.githubusercontent.com/assets/636752/7146895/d8418f14-e2c4-11e4-9ff7-d98acc703fcf.png">](https://cloud.githubusercontent.com/assets/636752/7146895/d8418f14-e2c4-11e4-9ff7-d98acc703fcf.png)
 
