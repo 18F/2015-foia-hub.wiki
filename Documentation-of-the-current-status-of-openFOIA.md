@@ -6,6 +6,9 @@ After an extensive discovery process with students, transparency groups, journal
 
 ## Home Page
 
+First time and infrequent users are often unclear on which agency might have the records that they need. 
+To help this, a user can search by: agency name (including partials), abbreviations, and also by text in the agency descriptions. For example, it's more common to refer to "ATF" instead of the "Bureau of Alcohol, Tobacco, Firearms and Explosives". 
+
 [<img src="https://cloud.githubusercontent.com/assets/636752/7146858/8553a1b6-e2c4-11e4-9be2-1d78b3af1f3d.png">](https://cloud.githubusercontent.com/assets/636752/7146858/8553a1b6-e2c4-11e4-9be2-1d78b3af1f3d.png)
 
 
