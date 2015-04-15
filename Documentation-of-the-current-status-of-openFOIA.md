@@ -9,6 +9,8 @@ After an extensive discovery process with students, transparency groups, journal
 First time and infrequent users are often unclear on which agency might have the records that they need. 
 To help this, a user can search by: agency name (including partials), abbreviations, and also by text in the agency descriptions. For example, it's more common to refer to "ATF" instead of the "Bureau of Alcohol, Tobacco, Firearms and Explosives". 
 
+Some offices within cabinet-level departments are agencies in their own right. For example, the 'Census Bureau' and 'FBI' are also searchable as first-level entities, even though they are part of the Departments of Commerce and Justice respectively. Our user research indicates that people are more likely to search for 'Census' than they are 'Department of Commerce' if they are in fact looking for the Census Bureau. 
+
 [<img src="https://cloud.githubusercontent.com/assets/636752/7146858/8553a1b6-e2c4-11e4-9be2-1d78b3af1f3d.png">](https://cloud.githubusercontent.com/assets/636752/7146858/8553a1b6-e2c4-11e4-9be2-1d78b3af1f3d.png)
 
 
@@ -25,6 +27,8 @@ Here's a close up of the banner at the top:
 [<img src="https://cloud.githubusercontent.com/assets/636752/7147194/1d7c5d82-e2c7-11e4-88e1-5d341e236ec0.png">](https://cloud.githubusercontent.com/assets/636752/7147194/1d7c5d82-e2c7-11e4-88e1-5d341e236ec0.png)
 
 # Agency Landing Page
+
+For agencies such as the Department of Justice (with decentralized FOIA processing), pages like this also help users navigate the FOIA related hierarchy of the federal government. 
 
 [<img src="https://cloud.githubusercontent.com/assets/636752/7146767/ddac03c2-e2c3-11e4-8858-40a6ba419a8f.png">](https://cloud.githubusercontent.com/assets/636752/7146767/ddac03c2-e2c3-11e4-8858-40a6ba419a8f.png)
 
