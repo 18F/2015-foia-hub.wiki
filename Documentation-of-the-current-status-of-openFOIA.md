@@ -38,6 +38,16 @@ For agencies such as the Department of Justice (with decentralized FOIA processi
 
 [<img src="https://cloud.githubusercontent.com/assets/636752/7146767/ddac03c2-e2c3-11e4-8858-40a6ba419a8f.png">](https://cloud.githubusercontent.com/assets/636752/7146767/ddac03c2-e2c3-11e4-8858-40a6ba419a8f.png)
 
+Users unfamiliar with the FOIA process will find the most useful information on this page. Here we display: 
+
+- Information about the agency; 
+- Important FOIA contact information; 
+- Median processing time, so they have an expectation of how long a FOIA request could take; 
+- Links to important agency FOIA information, including its FOIA library or where its regulations are; and
+- FOIA request contact information, which provides multiple avenues by which a user can make a request. 
+
+openFOIA has information for 99 agencies and approximately 331 offices, each of which has their own agency landing page. This effectively reduces the barrier of entry on making a FOIA request by making it easier to discover the appropriate agency or office and better arms the user with information that is important to making a successful request. 
+
 [<img src="https://cloud.githubusercontent.com/assets/636752/7146895/d8418f14-e2c4-11e4-9ff7-d98acc703fcf.png">](https://cloud.githubusercontent.com/assets/636752/7146895/d8418f14-e2c4-11e4-9ff7-d98acc703fcf.png)
 
 # Listing All Federal Agencies
