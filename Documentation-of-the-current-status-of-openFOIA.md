@@ -16,7 +16,7 @@ Providing better search and routing will hopefully decrease the number of mis-ro
 [<img src="https://cloud.githubusercontent.com/assets/636752/7146858/8553a1b6-e2c4-11e4-9be2-1d78b3af1f3d.png">](https://cloud.githubusercontent.com/assets/636752/7146858/8553a1b6-e2c4-11e4-9be2-1d78b3af1f3d.png)
 
 
-Here's a close up of the banner at the top:
+Here's a close up of the banner at the top (banner text updated: 20150420):
 
 ![banner](https://cloud.githubusercontent.com/assets/636752/7232922/449fe2a6-e74c-11e4-8969-2543aa0ff8cd.png)
 
